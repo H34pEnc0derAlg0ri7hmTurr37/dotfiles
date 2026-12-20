@@ -1,0 +1,62 @@
+{
+	"layer": "top",
+	"position": "top",
+	"height": 32,
+	"spacing": 12,
+
+	"modules-left": [
+		"hyprland/worspaces",
+		"hyprland/window"
+	],
+
+	"modules-center": [
+		"clock"
+	],
+	
+	"modules-right": [
+		"network",
+		"pulseaudio",
+		"backlight",
+		"battery",
+		"tray"
+	],
+
+	"clock": {
+		"format": "{:%H:%M %d/%m/%Y}",
+		"tooltip": false
+	},
+
+	"network": {
+		"format-wifi": "WIFI {essid} ({signalStrength}%)",
+		"format-ethernet": "ETHERNET",
+		"format-disconnected": "OFFLINE",
+		"tooltip": false
+	},
+
+	"pulseaudio": {
+		"format": "VOL {volume}%",
+		"format-muted": "MUTE",
+		"tooltip": false
+	},
+
+	"backlight": {
+		"format": "LUM {percent}%",
+		"tooltip": false
+	},
+
+	"battery": {
+    		"format": "BAT {capacity}%",
+    		"format-charging": "CHG {capacity}%",
+    		"format-full": "FULL {capacity}%",
+    		"format-discharging": "BAT {capacity}%",
+    		"states": {
+        		"warning": 30,
+        		"critical": 15
+    		},
+    		"tooltip": true
+	},
+
+	"tray": {
+		"spacing": 10
+	}
+}
