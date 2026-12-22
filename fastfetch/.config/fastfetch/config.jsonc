@@ -1,0 +1,30 @@
+{
+"$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+"logo": {
+    "source": "arch",
+    "color": {
+      "1": "magenta",   // première couleur du logo
+      "2": "magenta"       // deuxième couleur du logo
+    }
+},
+"display": {
+    "color": {
+      "keys": "magenta" // les étiquettes : OS, Kernel, Shell...
+    }
+},
+"modules": [
+    {
+    "type": "title",
+    "color": {
+        "user": "magenta", // ton nom
+        "at": "white",    // le @
+        "host": "cyan"    // ta machine
+}
+    },
+    "separator",
+    "os", "kernel", "uptime", "packages", "shell",
+    "wm", "terminal", "cpu", "gpu", "memory",
+    "break",
+    "colors"
+]
+}
