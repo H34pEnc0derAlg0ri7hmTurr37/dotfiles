@@ -1,0 +1,51 @@
+/*config waybar*/
+{
+    "height": 38,
+    "layer": "top",
+    "spacing": 12,
+
+    "modules-left": [
+        "hyprland/workspaces"
+    ],
+
+    "modules-center": ["clock"],
+    "modules-right": ["network", "pulseaudio", "backlight", "battery", "tray"],
+    
+    "network": {
+        "format": "WIFI {essid}% ({signalStrength}%)",
+        "format-ethernet": "ETHERNET",
+        "format-disconnected": "OFFLINE",
+        "tooltip": false
+    },
+    
+    "pulseaudio": {
+        "format": "VOL : {volume}%",
+        "format-muted": "MUTE",
+        "tooltip": false
+    },
+
+    "backlight": {
+        "format": "LUM : {percent}%",
+        "tooltip": false
+    },
+
+    "battery": {
+        "format": "BAT : {capacity}%",
+        "format-charging": "CHG : {capacity}%",
+        "states": {
+            "warning": 30,
+            "critical": 10
+        },
+        "tooltip": true
+    },
+    
+    "clock": {
+        "format": "{:%A %d/%m/%Y\n%H:%M}",
+        "justify": "center",
+        "tooltip": false
+    },
+
+    "tray": {
+        "spacing": 10
+    }
+}
