@@ -1,0 +1,13 @@
+font=DejaVu Sans 11
+background-color=#1D1428
+text-color=#D8CBEA
+border-color=#A970FF
+border-size=2
+border-radius=10
+
+width=350
+height=120
+padding=12
+margin=10
+
+default-timeout=5000
