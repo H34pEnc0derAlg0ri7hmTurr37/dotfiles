@@ -15,6 +15,7 @@
         "format": "WIFI {essid}% ({signalStrength}%)",
         "format-ethernet": "ETHERNET",
         "format-disconnected": "OFFLINE",
+        "format-disabled": "WIFI disabled",
         "tooltip": false
     },
     
