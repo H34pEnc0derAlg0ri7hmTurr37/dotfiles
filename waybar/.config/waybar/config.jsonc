@@ -12,7 +12,7 @@
     "modules-right": ["network", "pulseaudio", "backlight", "battery", "tray"],
     
     "network": {
-        "format": "WIFI {essid}% ({signalStrength}%)",
+        "format": "WIFI {essid} ({signalStrength}%)",
         "format-ethernet": "ETHERNET",
         "format-disconnected": "OFFLINE",
         "format-disabled": "WIFI disabled",
