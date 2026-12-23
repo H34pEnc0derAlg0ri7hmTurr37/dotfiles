@@ -68,7 +68,7 @@ sudo pacman -S --needed hyprland hyprlock hyprpaper waybar wofi mako kitty \
 1. Back up your current configs (Stow won't overwrite existing files)
 2. Clone the repository into your home directory:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/dotfiles.git ~/dotfiles
+   git clone https://github.com/HeapTurret/dotfiles.git ~/dotfiles
    ```
 3. Create the symlinks:
    ```bash

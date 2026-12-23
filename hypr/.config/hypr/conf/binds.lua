@@ -90,7 +90,7 @@ hl.bind(mod .. " + DOWN",
 
 -- Screenshots
 hl.bind("PRINT",
-	hl.dsp.exec_cmd('mkdir -p "$HOME/Pictures" && grim -g "$(slurp)" "$HOME/Pictures/screenshot.png"'))
+	hl.dsp.exec_cmd('mkdir -p "$HOME/Pictures" && grim -g "$(slurp)" "$HOME/Pictures/screenshot_$(date +%Y-%m-%d_%H-%M-%S).png"'))
 
 -- Multimedia
 hl.bind("XF86AudioRaiseVolume",

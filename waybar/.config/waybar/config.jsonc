@@ -1,6 +1,5 @@
 /*config waybar*/
 {
-    "height": 38,
     "layer": "top",
     "spacing": 12,
 
